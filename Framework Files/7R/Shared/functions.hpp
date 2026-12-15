@@ -62,9 +62,6 @@
 		file = "7R\Support";
 		class supportStatusReport{};
 	};
-	
-	
-
 	class arty
 	{
 		file = "7R\Support\FireSupport";
@@ -171,7 +168,7 @@
 	};
 	class CleanUp {
 		file = "7R\AI\CleanUp";
-		class cleanUpLoop{postInit = true};
+		class cleanUpLoop{postInit = 1;};
 	};
 	class AIEH {
 		file = "7R\AI\Eventhandler";
